@@ -1,0 +1,29 @@
+# ocr-rag — build output
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# local data and uploads
+src/ManuscriptRag.API/manuscripts.db
+src/ManuscriptRag.API/uploads/
+uploads/
+*.db
+*.db-shm
+*.db-wal
+
+# secrets and local configuration
+.env
+appsettings.Local.json
+
+# runtime logs and scratch output
+*.log
+server.log
+server.err.log
+error.txt
+output.txt
+run_error.txt
+run_output.txt
+compose_up*.txt
+img_build*.txt

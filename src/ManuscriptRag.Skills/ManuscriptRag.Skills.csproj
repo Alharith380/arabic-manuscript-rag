@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="ArabicOcr\fiqa.cipher.txt" LogicalName="ManuscriptRag.Skills.ArabicOcr.fiqa.cipher.txt" />
+    <EmbeddedResource Include="ArabicOcr\normalize.cipher.txt" LogicalName="ManuscriptRag.Skills.ArabicOcr.normalize.cipher.txt" />
+    <EmbeddedResource Include="ArabicOcr\sanad.cipher.txt" LogicalName="ManuscriptRag.Skills.ArabicOcr.sanad.cipher.txt" />
+    <EmbeddedResource Include="ArabicOcr\quality.cipher.txt" LogicalName="ManuscriptRag.Skills.ArabicOcr.quality.cipher.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ManuscriptRag.Domain\ManuscriptRag.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

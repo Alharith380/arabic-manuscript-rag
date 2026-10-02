@@ -1,0 +1,45 @@
+:root {
+  --blue: #2F7DF6;
+  --blue-tint: #EAF2FE;
+  --purple: #7C3AED;
+  --purple-tint: #F3ECFE;
+  --green: #16A34A;
+  --green-tint: #D1FAE5;
+  --green-dark: #047857;
+  --amber-tint: #FEF3C7;
+  --amber-dark: #B45309;
+  --red: #DC2626;
+  --red-tint: #FEE2E2;
+  --ink: #111827;
+  --text: #111827;
+  --text-sub: #6B7280;
+  --text-disabled: #9CA3AF;
+  --border: #E5E7EB;
+  --bg: #FFFFFF;
+  --bg-soft: #F9FAFB;
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --shadow-modal: 0 10px 40px rgba(17, 24, 39, 0.12);
+  --shadow-toast: 0 4px 18px rgba(17, 24, 39, 0.08);
+  --shadow-mobile: 0 0 40px rgba(17, 24, 39, 0.15);
+  --font: "Inter", "Segoe UI", Tahoma, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hidden {
+  display: none !important;
+}

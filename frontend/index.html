@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>aLown</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/ui.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="logo-badge">aL</div>
+        <h1>aLown</h1>
+      </div>
+
+      <nav class="nav-groups">
+        <div class="nav-group open">
+          <div class="nav-group-label">الرئيسية</div>
+          <div class="nav-menu">
+            <button class="nav-item active" data-page="dashboard">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+              <span>لوحة التحكم</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="nav-group open">
+          <div class="nav-group-toggle">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+            <span>المحتوى</span>
+            <svg class="expander" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="nav-group-body">
+            <button class="nav-item" data-page="ocr">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span>معالجة المخطوطات</span>
+            </button>
+            <button class="nav-item" data-page="docs">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              <span>المستندات</span>
+            </button>
+            <button class="nav-item" data-page="chat">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>المحادثة</span>
+            </button>
+            <button class="nav-item" data-page="voice">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+              <span>الصوت</span>
+            </button>
+            <button class="nav-item" data-page="skills">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span>المهارات</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="nav-group open">
+          <div class="nav-group-toggle">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>النظام</span>
+            <svg class="expander" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="nav-group-body">
+            <button class="nav-item" data-page="settings">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+              <span>الإعدادات</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <div class="account-row">
+        <div class="account">
+          <div class="avatar">ع</div>
+          <div class="account-info">
+            <span class="account-name">المستخدم</span>
+            <span class="account-mail">user@alown.local</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-col">
+      <header class="topbar">
+        <div class="tb-left">
+          <button class="icon-btn" id="sidebarToggle" aria-label="القائمة">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <h2 id="pageTitle">لوحة التحكم</h2>
+        </div>
+        <div class="tb-right">
+          <button class="icon-btn" aria-label="الوضع الليلي">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <button class="btn btn-outline btn-sm" id="keyPill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+            <span id="keyPillText">غير مفعل</span>
+            <span class="label label-warn" id="keyPillState">ضعيف</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="page active" id="page-dashboard">
+          <div class="page-header">
+            <div>
+              <h2>لوحة التحكم</h2>
+              <p class="page-sub">نظرة عامة على المخطوطات والمعالجة</p>
+            </div>
+            <button class="btn btn-primary" data-goto="ocr">+ معالجة جديدة</button>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-card">
+              <div class="stat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+              <div>
+                <div class="stat-value" id="statDocs">0</div>
+                <div class="stat-label">إجمالي المستندات</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+              <div>
+                <div class="stat-value" id="statProcessed">0</div>
+                <div class="stat-label">معالجة مكتملة</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></div>
+              <div>
+                <div class="stat-value" id="statFailed">0</div>
+                <div class="stat-label">معالجة فاشلة</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
+              <div>
+                <div class="stat-value" id="statChunks">0</div>
+                <div class="stat-label">المقاطع المفهرسة</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+              <div>
+                <div class="stat-value" id="statVectors">0</div>
+                <div class="stat-label">المتجهات المخزنة</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg></div>
+              <div>
+                <div class="stat-value" id="statTranscripts">0</div>
+                <div class="stat-label">النصوص الصوتية</div>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <h3 style="margin-bottom:12px;font-size:15px;font-weight:700;">إجراءات سريعة</h3>
+            <div class="form-row">
+              <button class="btn btn-primary" data-goto="ocr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/></svg> رفع مخطوطة</button>
+              <button class="btn btn-outline" data-goto="chat">اسأل المخطوطة</button>
+              <button class="btn btn-outline" data-goto="voice">تحليل صوتي</button>
+              <button class="btn btn-outline" data-export="json"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> تصدير JSON</button>
+              <button class="btn btn-outline" data-export="markdown"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> تصدير Markdown</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="page-ocr">
+          <div class="page-header">
+            <div>
+              <h2>معالجة المخطوطات</h2>
+              <p class="page-sub">ارفع صورة مخطوطة لاستخراج النص وفهرسته</p>
+            </div>
+          </div>
+          <div class="drop-zone hint" id="dropZone">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            <div class="drop-zone-title">اسحب الصورة هنا أو انقر للاختيار</div>
+            <span>يدعم PNG و JPEG</span>
+            <input type="file" id="ocrFileInput" accept="image/*" class="hidden">
+          </div>
+          <div class="progress hidden" id="ocrProgress">
+            <div class="spinner"></div>
+            <span>جارٍ استخراج النص وفهرسته...</span>
+          </div>
+          <div class="hidden" id="ocrResult">
+            <div class="card" style="margin-top:16px;">
+              <div class="form-row" style="justify-content:space-between;">
+                <div>
+                  <strong id="ocrDocName">مخطوطة</strong>
+                  <div class="form-info" id="ocrChunkCount"></div>
+                </div>
+              </div>
+              <div class="extracted-text" id="ocrText"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="page-docs">
+          <div class="page-header">
+            <div>
+              <h2>المستندات</h2>
+              <p class="page-sub">جميع المخطوطات المستخرجة</p>
+            </div>
+            <input type="search" class="input" id="docSearch" placeholder="بحث..." style="max-width:260px;">
+          </div>
+          <div class="card" style="padding:0;overflow:hidden;">
+            <div class="empty-text" id="docsEmpty">لا توجد مستندات بعد</div>
+            <table class="table hidden" id="docsTable">
+              <thead>
+                <tr>
+                  <th>الاسم</th>
+                  <th>الحالة</th>
+                  <th>المقاطع</th>
+                  <th>التاريخ</th>
+                  <th>إجراءات</th>
+                </tr>
+              </thead>
+              <tbody id="docsBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="page" id="page-chat">
+          <div class="page-header">
+            <div>
+              <h2>المحادثة</h2>
+              <p class="page-sub">اطرح سؤالاً عن محتوى مخطوطاتك</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="chat-history" id="chatHistory">
+              <div class="chat-empty" id="chatEmpty">اكتب سؤالك وابدأ المحادثة</div>
+            </div>
+          </div>
+          <div class="card hidden" id="chatSources">
+            <div style="margin-bottom:8px;font-weight:600;font-size:13px;color:var(--ink);">المصادر</div>
+            <div id="sourceList"></div>
+          </div>
+          <form class="form-row" id="chatForm" style="margin-top:14px;">
+            <input type="text" class="input" id="chatInput" placeholder="اسأل عن المخطوطات..." autocomplete="off">
+            <button type="submit" class="btn btn-primary btn-sm" id="chatSendBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              إرسال
+            </button>
+          </form>
+        </section>
+
+        <section class="page" id="page-voice">
+          <div class="page-header">
+            <div>
+              <h2>الصوت</h2>
+              <p class="page-sub">سجّل أو ارفع مقطعاً صوتياً واسأل مخطوطاتك</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="record-row">
+              <button class="record-btn" id="recordBtn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg>
+              </button>
+              <div>
+                <div style="font-weight:600;font-size:14px;" id="recordLabel">اضغط للتسجيل</div>
+                <div class="form-info" id="recIndicator" style="display:none;">جارٍ التسجيل...</div>
+              </div>
+            </div>
+            <div class="form-row" style="margin-top:16px;justify-content:space-between;">
+              <input type="file" id="audioFileInput" accept="audio/*" class="hidden">
+              <button class="btn btn-outline" id="uploadAudioBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                رفع ملف صوتي
+              </button>
+              <label class="form-info" style="display:flex;align-items:center;gap:8px;margin:0;">
+                <span>بحث بعد التفريغ</span>
+                <input type="checkbox" class="switch" id="searchAfterVoice" checked>
+              </label>
+            </div>
+            <div class="form-info" id="voiceStatus" style="display:none;"></div>
+          </div>
+          <div class="card hidden" id="voiceResult" style="margin-top:16px;">
+            <div class="form-row" style="justify-content:space-between;">
+              <strong>النص المُفرَّغ</strong>
+              <span class="label label-ok">جاهز</span>
+            </div>
+            <div class="extracted-text" id="voiceText"></div>
+            <div class="form-info" id="voiceLang"></div>
+          </div>
+          <div class="card hidden" id="voiceSourcesCard" style="margin-top:16px;">
+            <div style="margin-bottom:8px;font-weight:600;font-size:13px;color:var(--ink);">المصادر المرتبطة</div>
+            <div id="voiceSourceList"></div>
+          </div>
+        </section>
+
+        <section class="page" id="page-skills">
+          <div class="page-header">
+            <div>
+              <h2>المهارات</h2>
+              <p class="page-sub">أدوات معالجة وتصحيح النصوص العربية المستخرجة من المخطوطات</p>
+            </div>
+          </div>
+          <div class="card" style="margin-bottom:16px;">
+            <label class="form-info" style="margin-bottom:8px;display:block;font-size:13px;color:var(--ink);font-weight:600;">نص المخطوطة المستخرج</label>
+            <textarea class="input tall" id="skillInput" placeholder="الصق هنا النص العربي المستخرج بالـ OCR لتطبيق المهارة عليه..."></textarea>
+          </div>
+          <div class="skill-grid" id="skillsGrid"></div>
+          <div class="card hidden" id="skillResultCard" style="margin-top:16px;">
+            <strong style="font-size:13px;">النتيجة</strong>
+            <div class="skill-result" id="skillResultText"></div>
+          </div>
+        </section>
+
+        <section class="page" id="page-settings">
+          <div class="page-header">
+            <div>
+              <h2>الإعدادات</h2>
+              <p class="page-sub">إدارة إعدادات النظام</p>
+            </div>
+          </div>
+          <div class="about-grid">
+            <div class="card">
+              <h3 style="margin-bottom:16px;font-size:15px;font-weight:700;">مفتاح Mistral API</h3>
+              <div class="form-row">
+                <input type="password" class="input" id="settingsApiKey" placeholder="أدخل المفتاح...">
+                <button class="btn btn-primary" id="settingsSaveKey">حفظ</button>
+              </div>
+              <div class="form-info" id="settingsKeyStatus"></div>
+            </div>
+            <div class="card">
+              <h3 style="margin-bottom:12px;font-size:15px;font-weight:700;">عن النظام</h3>
+              <p class="form-info">نظام aLown لاستخراج النصوص من المخطوطات والفهرسة والاسترجاع والمحادثة باستخدام تقنيات RAG.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="modal-overlay hidden" id="docModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 class="modal-title" id="docDetailName">مستند</h3>
+        <button class="modal-close" id="docModalClose">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="form-row" style="gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+          <span class="label label-ok" id="docDetailStatus">مكتمل</span>
+          <span class="form-info" id="docDetailChunks"></span>
+        </div>
+        <div class="extracted-text" id="docDetailText" style="max-height:420px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="/js/utils/dom.js"></script>
+  <script src="/js/utils/toast.js"></script>
+  <script src="/js/core/api.js"></script>
+  <script src="/js/core/router.js"></script>
+  <script src="/js/services/dashboard.js"></script>
+  <script src="/js/services/ocr.js"></script>
+  <script src="/js/services/documents.js"></script>
+  <script src="/js/services/chat.js"></script>
+  <script src="/js/services/voice.js"></script>
+  <script src="/js/services/skills.js"></script>
+  <script src="/js/services/settings.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- Secrets (Skills:EncryptionKey, Mistral:ApiKey, ...) live in the user store, never in git. -->
+    <UserSecretsId>manuscript-rag-7c4b9e12-3d58-4a6f-b297-81e05c3a6f24</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AspNetCoreRateLimit" Version="5.0.0" />
+    <PackageReference Include="MediatR" Version="12.4.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ManuscriptRag.Application\ManuscriptRag.Application.csproj" />
+    <ProjectReference Include="..\ManuscriptRag.Infrastructure\ManuscriptRag.Infrastructure.csproj" />
+    <ProjectReference Include="..\ManuscriptRag.Skills\ManuscriptRag.Skills.csproj" />
+  </ItemGroup>
+
+</Project>
