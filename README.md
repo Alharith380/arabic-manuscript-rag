@@ -1,5 +1,7 @@
 # ManuscriptRag — OCR & RAG System for Arabic Manuscripts
 
+[![CI](https://github.com/Alharith380/arabic-manuscript-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/Alharith380/arabic-manuscript-rag/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Turn images of Arabic manuscripts into a searchable, queryable knowledge base. Upload a photo or scan, the system cleans it, extracts the text with OCR, and lets you **search it semantically and chat with it** — in natural language, in Arabic.
 
 ---
@@ -77,8 +79,8 @@ A dependency-free SPA served by the API at `http://localhost:5211/` with seven p
 ### Option 1 — run locally (simplest)
 
 ```bash
-git clone https://github.com/<your-user>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/Alharith380/arabic-manuscript-rag.git
+cd arabic-manuscript-rag
 
 dotnet build
 dotnet run --project src/ManuscriptRag.API
@@ -183,6 +185,7 @@ dotnet test          # 87 tests — no network, no API key, no image fixtures ne
 |---------|-------|----------|
 | `ManuscriptRag.Application.Tests` | 47 | document pipeline, RAG chat, voice transcription, prompt builder, chunking |
 | `ManuscriptRag.Infrastructure.Tests` | 40 | image pre-processing chain (deskew, orientation, spread split…) + vector store adapters |
+| `ManuscriptRag.Skills.Tests` | — | skill registration (Arabic skills are registered only when the encryption key is set) |
 
 HTTP smoke test against a running stack (Qdrant required):
 
@@ -218,3 +221,6 @@ See [docs/architecture.md](docs/architecture.md) for the full design.
 
 Built with **.NET 8** · **Mistral AI** · **Qdrant** · **EF Core + SQLite** · **xUnit**.
 
+## License
+
+MIT — see [LICENSE](LICENSE).
